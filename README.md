@@ -1,4 +1,4 @@
-This is a demonstration for students
+# This is a demonstration for students
 
 # Project Title
 
@@ -16,9 +16,6 @@ Steps someone else can follow to run it.
 
 ## Technologies Used
 - List languages, libraries, or frameworks
-
-## Future Improvements (optional)
-- Feature ideas or next steps
 
 ## License
 MIT (or whatever license you selected)
